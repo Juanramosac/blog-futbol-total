@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fútbol Total - Quiénes somos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-warning" href="index.html">⚽ Fútbol Total</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+        aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="about.html">Quiénes somos</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-4 flex-grow-1">
+    <div class="row g-4">
+
+      <aside class="col-md-3">
+        <div class="card border-success">
+          <div class="card-header bg-success text-white fw-bold">Lo que encontrarás</div>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item">Biografías de leyendas</li>
+            <li class="list-group-item">Sus mayores logros</li>
+            <li class="list-group-item">Datos curiosos</li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- Columna central: por qué existe este proyecto -->
+      <section class="col-md-6">
+        <h1 class="h3 text-success mb-3">Quiénes somos</h1>
+
+        <!-- Acordeón de Bootstrap: cada pregunta se abre al hacer clic -->
+        <div class="accordion shadow-sm" id="acordeonSobreMi">
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                data-bs-target="#quienSoy" aria-expanded="true" aria-controls="quienSoy">
+                ¿Quién soy?
+              </button>
+            </h2>
+            <div id="quienSoy" class="accordion-collapse collapse show" data-bs-parent="#acordeonSobreMi">
+              <div class="accordion-body">
+                Me llamo <strong>Juan Ramos</strong> y soy estudiante de desarrollo web full stack.
+                <strong>Fútbol Total</strong> nació como proyecto de clase para practicar HTML,
+                Bootstrap y JavaScript.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#porQue" aria-expanded="false" aria-controls="porQue">
+                ¿Por qué un blog de leyendas?
+              </button>
+            </h2>
+            <div id="porQue" class="accordion-collapse collapse" data-bs-parent="#acordeonSobreMi">
+              <div class="accordion-body">
+                El fútbol es lo que más me apasiona, y en concreto los jugadores históricos: Pelé,
+                Maradona, Cruyff... Las nuevas generaciones conocen sus nombres, pero no siempre su
+                historia. Este blog existe para contarla.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#queViene" aria-expanded="false" aria-controls="queViene">
+                ¿Qué viene después?
+              </button>
+            </h2>
+            <div id="queViene" class="accordion-collapse collapse" data-bs-parent="#acordeonSobreMi">
+              <div class="accordion-body">
+                Quiero seguir sumando leyendas, como Zidane, Ronaldinho o Eusébio. ¿Tienes alguna
+                en mente? Escríbeme en la página de
+                <a href="contact.html" class="link-success">Contacto</a>.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <aside class="col-md-3">
+        <div class="card border-success">
+          <div class="card-header bg-success text-white fw-bold">El autor</div>
+          <div class="card-body text-center">
+            <p class="display-6 mb-2">⚽</p>
+            <p class="fw-bold mb-1">Juan Ramos</p>
+            <p class="small text-muted mb-0">Estudiante de desarrollo full stack</p>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white pt-4 pb-3 mt-auto">
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-md-5">
+          <p class="mb-1 fw-bold text-warning">⚽ Fútbol Total</p>
+          <p class="mb-0 small text-white-50">Un blog sobre las leyendas que hicieron historia en el fútbol.</p>
+        </div>
+        <div class="col-md-4">
+          <p class="mb-1 fw-bold text-warning">Contacto</p>
+          <p class="mb-0 small">contacto@futboltotal.com</p>
+          <p class="mb-0 small">Tel: 000 000 000</p>
+        </div>
+        <div class="col-md-3 text-md-end">
+          <p class="mb-1 fw-bold text-warning">Autor</p>
+          <p class="mb-0 small">Juan Ramos</p>
+        </div>
+      </div>
+      <hr class="border-secondary">
+      <p class="mb-0 small text-white-50 text-center">© 2026 Fútbol Total · Imágenes: Wikimedia Commons</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
