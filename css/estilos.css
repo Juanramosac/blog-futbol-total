@@ -1,0 +1,10 @@
+/* Estilos propios del blog.
+   Casi todo el diseño viene de Bootstrap; aquí solo va lo que Bootstrap no trae. */
+
+/* Fotos de los artículos: en móvil no ocupan toda la pantalla
+   y se recortan desde arriba para que se vea la cara del jugador. */
+.foto-leyenda {
+  max-height: 260px;
+  width: 100%;
+  object-position: top;
+}
